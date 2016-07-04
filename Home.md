@@ -16,9 +16,9 @@
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
 
 ## Material Design
-* [Material Design туториал](https://habrahabr.ru/company/redmadrobot/blog/252773/)
-* [Material Design официальное руководство от Google](https://material.google.com/layout/metrics-keylines.html)
-* [Перевод на русский Material Design официальное руководство от Google](http://css-live.ru/articles/materialnyj-dizajn-maket-metriki-i-kontury.html)
+* [Material Design - туториал](https://habrahabr.ru/company/redmadrobot/blog/252773/)
+* [Material Design - официальное руководство от Google](https://material.google.com/layout/metrics-keylines.html)
+* [Перевод на русский: Material Design - официальное руководство от Google](http://css-live.ru/articles/materialnyj-dizajn-maket-metriki-i-kontury.html)
 * [Методичка по Material Design-у](https://www.dropbox.com/s/q0h38p8nls6mtm7/material_design.pdf?dl=0)
 * [Material Design Icons 1](https://design.google.com/icons/)
 * [Material Design Icons 2](https://materialdesignicons.com)
