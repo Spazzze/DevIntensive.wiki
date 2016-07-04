@@ -2,10 +2,14 @@
 ## Качество кода:
 * [Best practices для Android](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
-* Best practices для Android официальная документация
-  * [Best Practices](https://developer.android.com/guide/practices/index.html)
-  * [Best Practices for User Interface](https://developer.android.com/training/best-ui.html)
+* [Best practices для Android официальная документация](https://developer.android.com/training/best-ui.html). Включает в себя:
+  * [Best Practices for User Interface](https://developer.android.com/training/best-ui.html) 
+  * [Best Practices for User Input](https://developer.android.com/training/best-user-input.html)
+  * [Best Practices for Background Jobs](https://developer.android.com/training/best-background.html)**
   * [Best Practices for Performance](https://developer.android.com/training/best-performance.html)
+  * [Best Practices for Security & Privacy](https://developer.android.com/training/best-security.html)
+  * [Best Practices for Permissions and Identifiers](https://developer.android.com/training/best-permissions-ids.html)
+  * [Best Practices for Testing](https://developer.android.com/training/testing/index.html)
 * [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
 
 ##Настройка Android Studio
