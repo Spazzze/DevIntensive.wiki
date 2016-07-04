@@ -11,14 +11,15 @@
 * [Несколько полезных шаблонов для Android-разработки](https://habrahabr.ru/post/183502/)
 
 ## Material Design
-* [All Android Device Metrics](https://design.google.com/devices/) 
-* [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/) 
+* [Material Design туториал](https://habrahabr.ru/company/redmadrobot/blog/252773/)
 * [Material Design официальное руководство от Google](https://material.google.com/layout/metrics-keylines.html)
 * [Перевод на русский Material Design официальное руководство от Google](http://css-live.ru/articles/materialnyj-dizajn-maket-metriki-i-kontury.html)
 * [Методичка по Material Design-у](https://www.dropbox.com/s/q0h38p8nls6mtm7/material_design.pdf?dl=0)
 * [Material Design Icons 1](https://design.google.com/icons/)
 * [Material Design Icons 2](https://materialdesignicons.com)
 * [Material Design Icons 3](https://www.materialui.co/icons)
+* [All Android Device Metrics](https://design.google.com/devices/) 
+* [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/) 
 
 ## Другое
 * [Основы верстки для нативных андроид приложений](https://habrahabr.ru/post/181820/)
@@ -31,7 +32,6 @@
 * [URI — сложно о простом](https://habrahabr.ru/post/232385/)
 * [Picasso - A powerful image downloading and caching library for Android](http://square.github.io/picasso/)
 * [Android runtime permissions. Почему, зачем и как](https://habrahabr.ru/post/278945/)
-* [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ## Полезные ссылки общего назначения:
 * [Онлайн компилятор Java](https://repl.it/languages/java)
