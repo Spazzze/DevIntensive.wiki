@@ -23,12 +23,9 @@
 * [Android Material Design Floating Labels for EditText](http://www.androidhive.info/2015/09/android-material-design-floating-labels-for-edittext/)
   * [Download code](https://www.dropbox.com/s/16q19hgdrsj474c/FloatingLabels.zip?dl=0)
 * [URI — сложно о простом](https://habrahabr.ru/post/232385/)
-* []()
-* []()
-* []()
-м
-* []()
-
+* [Picasso - A powerful image downloading and caching library for Android](http://square.github.io/picasso/)
+* [Android runtime permissions. Почему, зачем и как из песочницы](https://habrahabr.ru/post/278945/)
+* [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ## Полезные ссылки общего назначения:
 * [Онлайн компилятор Java и другие](https://repl.it/languages/java)
