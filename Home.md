@@ -1,7 +1,7 @@
 ## Полезные ссылки:
 * [Best practices для Android](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
-* [Device Metrics](https://design.google.com/devices/) 
+* [All Android Device Metrics](https://design.google.com/devices/) 
 * [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/) 
 * [Material Design](https://material.google.com/layout/metrics-keylines.html/)
 * [Material Design Icons 1](https://design.google.com/icons/)
