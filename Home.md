@@ -19,7 +19,7 @@
   * [Download code](https://www.dropbox.com/s/16q19hgdrsj474c/FloatingLabels.zip?dl=0)
 
 ## Полезные ссылки общего назначения:
-* [Маски телефонных номеров всех стран](http://andr-04.github.io/inputmask-multi/ru.html)
+* [Подбор маски ввода по номеру телефона](http://andr-04.github.io/inputmask-multi/ru.html)
 * [Хороший сайт по Regex](https://regex101.com/)
 
 
