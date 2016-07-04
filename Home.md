@@ -1,3 +1,17 @@
-## Полезные ссылки: 
-* http://evel.io/2013/07/21/rounded-avatars-in-android/
-* https://habrahabr.ru/post/277813/
+## Полезные ссылки:
+* [Best practices для Android](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
+* [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
+* [Device Metrics](https://design.google.com/devices/) 
+* [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/) 
+* [Material Design](https://material.google.com/layout/metrics-keylines.html/)
+* [Material Design Icons 1](https://design.google.com/icons/)
+* [Material Design Icons 2](https://materialdesignicons.com/)
+* [Несколько полезных шаблонов для Android-разработки](https://habrahabr.ru/post/183502/)
+* [Rounded avatars in Android](http://evel.io/2013/07/21/rounded-avatars-in-android/)
+* [Перехватываем всё с помощью CoordinatorLayout Behavior](https://habrahabr.ru/post/277813/)
+
+
+
+## Troubleshooting
+
+* [Keyboard layout stop switching sometimes](https://youtrack.jetbrains.com/issue/IDEABKL-6290#u=1414423486771)
