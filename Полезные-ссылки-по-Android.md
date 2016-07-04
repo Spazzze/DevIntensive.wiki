@@ -1,23 +1,28 @@
-## Полезные ссылки по Android:
 
+***
+
+## Качество кода:
 * [Best practices для Android](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
 * [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
 
-***
-
+##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
 * [Несколько полезных шаблонов для Android-разработки](https://habrahabr.ru/post/183502/)
+
+## Material Design
 * [All Android Device Metrics](https://design.google.com/devices/) 
 * [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/) 
 * [Material Design официальное руководство от Google](https://material.google.com/layout/metrics-keylines.html)
 * [Перевод на русский Material Design официальное руководство от Google](http://css-live.ru/articles/materialnyj-dizajn-maket-metriki-i-kontury.html)
+* [Методичка по Material Design-у](https://www.dropbox.com/s/q0h38p8nls6mtm7/material_design.pdf?dl=0)
 * [Material Design Icons 1](https://design.google.com/icons/)
 * [Material Design Icons 2](https://materialdesignicons.com)
 * [Material Design Icons 3](https://www.materialui.co/icons)
-* [Автоматизация нарезки графики для мобильных устройств](http://your-scorpion.ru/blog/automator_image_crop/)
+
+## Другое
 * [Основы верстки для нативных андроид приложений](https://habrahabr.ru/post/181820/)
-* [Методичка по Material Design-у](https://www.dropbox.com/s/q0h38p8nls6mtm7/material_design.pdf?dl=0)
+* [Автоматизация нарезки графики для мобильных устройств](http://your-scorpion.ru/blog/automator_image_crop/)
 * [Rounded avatars in Android](http://evel.io/2013/07/21/rounded-avatars-in-android/)
 * [Овладение Coordinator Layout](https://habrahabr.ru/post/270121/)
 * [Перехватываем всё с помощью CoordinatorLayout Behavior](https://habrahabr.ru/post/277813/)
@@ -25,12 +30,12 @@
   * [Download code](https://www.dropbox.com/s/16q19hgdrsj474c/FloatingLabels.zip?dl=0)
 * [URI — сложно о простом](https://habrahabr.ru/post/232385/)
 * [Picasso - A powerful image downloading and caching library for Android](http://square.github.io/picasso/)
-* [Android runtime permissions. Почему, зачем и как из песочницы](https://habrahabr.ru/post/278945/)
+* [Android runtime permissions. Почему, зачем и как](https://habrahabr.ru/post/278945/)
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ## Полезные ссылки общего назначения:
-* [Онлайн компилятор Java и другие](https://repl.it/languages/java)
-* [Онлайн компилятор Java и другие 2](http://www.tutorialspoint.com/compile_java8_online.php)
+* [Онлайн компилятор Java](https://repl.it/languages/java)
+* [Онлайн компилятор Java 2](http://www.tutorialspoint.com/compile_java8_online.php)
 * [Подбор маски ввода по номеру телефона](http://andr-04.github.io/inputmask-multi/ru.html)
 * [Хороший сайт по Regex](https://regex101.com/)
 
