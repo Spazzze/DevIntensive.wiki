@@ -5,7 +5,7 @@
 * [Best practices для Android официальная документация](https://developer.android.com/training/best-ui.html). Включает в себя:
   * [Best Practices for User Interface](https://developer.android.com/training/best-ui.html) 
   * [Best Practices for User Input](https://developer.android.com/training/best-user-input.html)
-  * [Best Practices for Background Jobs](https://developer.android.com/training/best-background.html)**
+  * [Best Practices for Background Jobs](https://developer.android.com/training/best-background.html)
   * [Best Practices for Performance](https://developer.android.com/training/best-performance.html)
   * [Best Practices for Security & Privacy](https://developer.android.com/training/best-security.html)
   * [Best Practices for Permissions and Identifiers](https://developer.android.com/training/best-permissions-ids.html)
