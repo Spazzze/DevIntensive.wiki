@@ -1,6 +1,4 @@
-См. также [Полезные ссылки по ситуации](https://github.com/Spazzze/DevIntensive/wiki/%D0%9F%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%81%D0%B8%D1%82%D1%83%D0%B0%D1%86%D0%B8%D0%B8)
-***
-
+#Полезные ссылки для разработки под Android
 ## Качество кода:
 * [Best practices для Android](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
@@ -32,6 +30,8 @@
 * [URI — сложно о простом](https://habrahabr.ru/post/232385/)
 * [Picasso - A powerful image downloading and caching library for Android](http://square.github.io/picasso/)
 * [Android runtime permissions. Почему, зачем и как](https://habrahabr.ru/post/278945/)
+* [How to implement the Material-design Elevation for Pre-lollipop](http://stackoverflow.com/questions/30778189/how-to-implement-the-material-design-elevation-for-pre-lollipop)
+* [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ## Полезные ссылки общего назначения:
 * [Онлайн компилятор Java](https://repl.it/languages/java)
