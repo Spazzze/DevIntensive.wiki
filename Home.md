@@ -29,6 +29,7 @@
 ## Другое
 * [Основы верстки для нативных андроид приложений](https://habrahabr.ru/post/181820/)
 * [Автоматизация нарезки графики для мобильных устройств](http://your-scorpion.ru/blog/automator_image_crop/)
+* [Changing the Toolbar’s text color and overflow icon color](https://www.murrayc.com/permalink/2014/10/28/android-changing-the-toolbars-text-color-and-overflow-icon-color/)
 * [Rounded avatars in Android](http://evel.io/2013/07/21/rounded-avatars-in-android/)
 * [Овладение Coordinator Layout](https://habrahabr.ru/post/270121/)
 * [Перехватываем всё с помощью CoordinatorLayout Behavior](https://habrahabr.ru/post/277813/)
