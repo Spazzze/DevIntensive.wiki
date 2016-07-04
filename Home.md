@@ -2,6 +2,7 @@
 
 * [Best practices для Android](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
+* [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
 
 ***
 
