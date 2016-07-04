@@ -2,6 +2,10 @@
 ## Качество кода:
 * [Best practices для Android](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
+* Best practices для Android официальная документация
+  * [Best Practices](https://developer.android.com/guide/practices/index.html)
+  * [Best Practices for User Interface](https://developer.android.com/training/best-ui.html)
+  * [Best Practices for Performance](https://developer.android.com/training/best-performance.html)
 * [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
 
 ##Настройка Android Studio
