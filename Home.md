@@ -11,6 +11,7 @@
 * [Rounded avatars in Android](http://evel.io/2013/07/21/rounded-avatars-in-android/)
 * [Перехватываем всё с помощью CoordinatorLayout Behavior](https://habrahabr.ru/post/277813/)
 * [Android Material Design Floating Labels for EditText](http://www.androidhive.info/2015/09/android-material-design-floating-labels-for-edittext/)
+  * [Download code](https://www.dropbox.com/s/16q19hgdrsj474c/FloatingLabels.zip?dl=0)
 
 ## Полезные ссылки общего назначения:
 * [Хороший сайт по Regex](https://regex101.com/)
