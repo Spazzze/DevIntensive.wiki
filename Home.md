@@ -6,7 +6,6 @@
 
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
-* [Несколько полезных шаблонов для Android-разработки](https://habrahabr.ru/post/183502/)
 
 ## Material Design
 * [Material Design туториал](https://habrahabr.ru/company/redmadrobot/blog/252773/)
