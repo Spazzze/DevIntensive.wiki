@@ -1,6 +1,9 @@
 ## Полезные ссылки по Android:
+
 * [Best practices для Android](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
+
+***
 
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
 * [All Android Device Metrics](https://design.google.com/devices/) 
