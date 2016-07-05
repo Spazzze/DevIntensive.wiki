@@ -50,3 +50,7 @@
 ## Troubleshooting
 
 * [Keyboard layout stop switching sometimes](https://youtrack.jetbrains.com/issue/IDEABKL-6290#u=1414423486771)
+
+## Etc
+
+* [Музыка для программирования](http://musicforprogramming.net/)
