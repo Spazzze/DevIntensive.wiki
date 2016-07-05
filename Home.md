@@ -39,6 +39,7 @@
 * [Android runtime permissions. Почему, зачем и как](https://habrahabr.ru/post/278945/)
 * [How to implement the Material-design Elevation for Pre-lollipop](http://stackoverflow.com/questions/30778189/how-to-implement-the-material-design-elevation-for-pre-lollipop)
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
+* [Построение Android приложений шаг за шагом](https://habrahabr.ru/company/rambler-co/blog/275943/)
 
 ## Полезные ссылки общего назначения:
 * [Онлайн компилятор Java](https://repl.it/languages/java)
