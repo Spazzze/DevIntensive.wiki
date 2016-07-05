@@ -1,6 +1,5 @@
 #Полезные ссылки для разработки под Android
-Также рекомендую заглянуть сюда
-[Список полезных ссылок для Java программиста](https://github.com/Vedenin/useful-java-links/tree/master/link-rus)
+
 ## Качество кода:
 * [Best practices для Android. Разметка кода и другое](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
@@ -51,6 +50,10 @@
 * [Онлайн компилятор Java 2](http://www.tutorialspoint.com/compile_java8_online.php)
 * [Подбор маски ввода по номеру телефона](http://andr-04.github.io/inputmask-multi/ru.html)
 * [Хороший сайт по Regex](https://regex101.com/)
+
+## Полезные ссылки по Java:
+- [Список полезных ссылок для Java программиста](https://github.com/Vedenin/useful-java-links/tree/master/link-rus)
+- [1000+ часов видео по Java на русском (Курсы Ивана Головач)](https://habrahabr.ru/company/golovachcourses/blog/215275/)
 
 ## Troubleshooting
 
