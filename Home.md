@@ -1,4 +1,6 @@
 #Полезные ссылки для разработки под Android
+Также рекомендую заглянуть сюда
+[Список полезных ссылок для Java программиста](https://github.com/Vedenin/useful-java-links/tree/master/link-rus)
 ## Качество кода:
 * [Best practices для Android. Разметка кода и другое](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
