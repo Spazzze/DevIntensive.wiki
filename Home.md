@@ -62,3 +62,7 @@
 ## Etc
 
 * [Музыка для программирования](http://musicforprogramming.net/)
+
+## Fun
+
+* [Как писать неподдерживаемый код?](https://learn.javascript.ru/write-unmain-code)
