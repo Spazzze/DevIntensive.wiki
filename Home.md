@@ -12,6 +12,7 @@
   * [Best Practices for Permissions and Identifiers](https://developer.android.com/training/best-permissions-ids.html)
   * [Best Practices for Testing](https://developer.android.com/training/testing/index.html)
 * [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
+* [Построение Android приложений шаг за шагом](https://habrahabr.ru/company/rambler-co/blog/275943/)
 
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
@@ -40,7 +41,11 @@
 * [Android runtime permissions. Почему, зачем и как](https://habrahabr.ru/post/278945/)
 * [How to implement the Material-design Elevation for Pre-lollipop](http://stackoverflow.com/questions/30778189/how-to-implement-the-material-design-elevation-for-pre-lollipop)
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
-* [Построение Android приложений шаг за шагом](https://habrahabr.ru/company/rambler-co/blog/275943/)
+
+## Авторизация Android-приложений с помощью социальных сетей
+  * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
+  * [Проверка подлинности источника запроса на стороне сервера](http://www.mobilab.ru/androiddev/verifyingbackendcall.html)
+  * [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
 
 ## Книги
 [Б.Харди, Б.Филлипс - Android. Программирование для профессионалов](https://www.dropbox.com/s/xixrmxe7i1vfakr/%D0%91.%D0%A5%D0%B0%D1%80%D0%B4%D0%B8%2C%20%D0%91.%D0%A4%D0%B8%D0%BB%D0%BB%D0%B8%D0%BF%D1%81%20-%20Android.%20%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2.%202-%D0%B5%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20-%202016.pdf?dl=0)
