@@ -43,6 +43,7 @@
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ## Авторизация Android-приложений с помощью социальных сетей
+  * [Аутентификация через OAuth2](http://developer.alexanderklimov.ru/android/theory/oauth.php)
   * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
   * [Проверка подлинности источника запроса на стороне сервера](http://www.mobilab.ru/androiddev/verifyingbackendcall.html)
   * [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
