@@ -27,7 +27,7 @@
 * [All Android Device Metrics](https://design.google.com/devices/) 
 * [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/) 
 
-## Другое
+### Разное по верстке
 * [Основы верстки для нативных андроид приложений](https://habrahabr.ru/post/181820/)
 * [Автоматизация нарезки графики для мобильных устройств](http://your-scorpion.ru/blog/automator_image_crop/)
 * [Changing the Toolbar’s text color and overflow icon color](https://www.murrayc.com/permalink/2014/10/28/android-changing-the-toolbars-text-color-and-overflow-icon-color/)
@@ -42,12 +42,19 @@
 * [How to implement the Material-design Elevation for Pre-lollipop](http://stackoverflow.com/questions/30778189/how-to-implement-the-material-design-elevation-for-pre-lollipop)
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
-## Авторизация Android-приложений с помощью социальных сетей
+## Network
+  * [RESTful API для сервера – делаем правильно](https://habrahabr.ru/post/144011/)
+  * [Почти всё про работу с Retrofit](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
+  * **Управление сетевыми запросами при повороте экрана**
+   * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
+   * [Chronos](https://habrahabr.ru/company/redmadrobot/blog/263111/)
+   * [Retain fragments](http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html)
   * [Аутентификация через OAuth2](http://developer.alexanderklimov.ru/android/theory/oauth.php)
-  * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
-  * [Проверка подлинности источника запроса на стороне сервера](http://www.mobilab.ru/androiddev/verifyingbackendcall.html)
-  * [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
-  * [Tips for integrating with Google Accounts on Android](http://android-developers.blogspot.ru/2014/10/tips-for-integrating-with-google.html)
+  * **Авторизация Android-приложений с помощью социальных сетей**
+   * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
+   * [Проверка подлинности источника запроса на стороне сервера](http://www.mobilab.ru/androiddev/verifyingbackendcall.html)
+   * [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
+   * [Tips for integrating with Google Accounts on Android](http://android-developers.blogspot.ru/2014/10/tips-for-integrating-with-google.html)
 
 ## Книги
  * [Б.Харди, Б.Филлипс - Android. Программирование для профессионалов](https://www.dropbox.com/s/xixrmxe7i1vfakr/%D0%91.%D0%A5%D0%B0%D1%80%D0%B4%D0%B8%2C%20%D0%91.%D0%A4%D0%B8%D0%BB%D0%BB%D0%B8%D0%BF%D1%81%20-%20Android.%20%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2.%202-%D0%B5%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20-%202016.pdf?dl=0)
