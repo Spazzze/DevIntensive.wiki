@@ -29,6 +29,7 @@
 
 ### Разное по верстке
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
+* [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0)
 * [Основы верстки для нативных андроид приложений](https://habrahabr.ru/post/181820/)
 * [Автоматизация нарезки графики для мобильных устройств](http://your-scorpion.ru/blog/automator_image_crop/)
 * [Changing the Toolbar’s text color and overflow icon color](https://www.murrayc.com/permalink/2014/10/28/android-changing-the-toolbars-text-color-and-overflow-icon-color/)
