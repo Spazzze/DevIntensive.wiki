@@ -28,6 +28,7 @@
 * [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/) 
 
 ### Разное по верстке
+* [Context, Activity, Service](http://programador.ru/android-class-diagram/)
 * [Основы верстки для нативных андроид приложений](https://habrahabr.ru/post/181820/)
 * [Автоматизация нарезки графики для мобильных устройств](http://your-scorpion.ru/blog/automator_image_crop/)
 * [Changing the Toolbar’s text color and overflow icon color](https://www.murrayc.com/permalink/2014/10/28/android-changing-the-toolbars-text-color-and-overflow-icon-color/)
