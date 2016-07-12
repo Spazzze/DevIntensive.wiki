@@ -45,6 +45,7 @@
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ## Network
+  * [jsonschema2pojo](http://www.jsonschema2pojo.org/)
   * [RESTful API для сервера – делаем правильно](https://habrahabr.ru/post/144011/)
   * [Почти всё про работу с Retrofit](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
   * **Управление сетевыми запросами при повороте экрана**
