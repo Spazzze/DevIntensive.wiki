@@ -67,6 +67,7 @@
  * [Genymotion with Google Play Services](https://www.dropbox.com/sh/hqcz0u06izwzomq/AAC6OxWn44ZrMDOBnpbZZqqSa?dl=0)
 
 ## Полезные ссылки общего назначения:
+* [Удобная вещь, чтобы научиться работать с Git, learngitbranching.js.org](http://learngitbranching.js.org/)
 * [Онлайн компилятор Java](https://repl.it/languages/java)
 * [Онлайн компилятор Java 2](http://www.tutorialspoint.com/compile_java8_online.php)
 * [Подбор маски ввода по номеру телефона](http://andr-04.github.io/inputmask-multi/ru.html)
