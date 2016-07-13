@@ -25,11 +25,25 @@
 * [Material Design Icons 2](https://materialdesignicons.com)
 * [Material Design Icons 3](https://www.materialui.co/icons)
 * [All Android Device Metrics](https://design.google.com/devices/) 
-* [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/) 
+* [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/)
+
+## Основа
+* [Context, Activity, Service](http://programador.ru/android-class-diagram/)
+* [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
 
 ### Разное по верстке
-* [Context, Activity, Service](http://programador.ru/android-class-diagram/)
-* [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0)
+* [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
+* [RecyclerView](https://developer.android.com/training/material/lists-cards.html)
+ * [Layout animations on RecyclerView](http://antonioleiva.com/layout-animations-on-recyclerview/)
+ * [RecyclerView и CardView ](https://habrahabr.ru/post/237101/)
+ * [Пример использования CardView и RecyclerView в Android](http://www.fandroid.info/primer-ispolzovaniya-cardview-i-recyclerview-v-android/)
+ * [ANDROID RECYCLERVIEW FILTER SEARCH FUNCTIONALITY WITH SEARCH SUGGEST](http://inducesmile.com/android/android-recyclerview-filter-search-functionality-with-search-suggest/)
+* [Адаптеры и списки](http://metanit.com/java/android/5.1.php)
+* [ListView](https://developer.android.com/guide/topics/ui/layout/listview.html)
+ * [Знакомьтесь - ListView](http://developer.alexanderklimov.ru/android/views/listview.php)
+ * [Using lists in Android (ListView) - Tutorial](http://www.vogella.com/tutorials/AndroidListView/article.html)
+* [LayoutInflater (на русском)](http://developer.alexanderklimov.ru/android/theory/layoutinflater.php)
+  * [LayoutInflater. Учимся использовать.](http://startandroid.ru/ru/uroki/vse-uroki-spiskom/80-urok-40-layoutinflater-uchimsja-ispolzovat.html)
 * [Основы верстки для нативных андроид приложений](https://habrahabr.ru/post/181820/)
 * [Автоматизация нарезки графики для мобильных устройств](http://your-scorpion.ru/blog/automator_image_crop/)
 * [Changing the Toolbar’s text color and overflow icon color](https://www.murrayc.com/permalink/2014/10/28/android-changing-the-toolbars-text-color-and-overflow-icon-color/)
@@ -45,19 +59,24 @@
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ## Network
-  * [jsonschema2pojo](http://www.jsonschema2pojo.org/)
-  * [RESTful API для сервера – делаем правильно](https://habrahabr.ru/post/144011/)
-  * [Почти всё про работу с Retrofit](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
-  * **Управление сетевыми запросами при повороте экрана**
-   * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
-   * [Chronos](https://habrahabr.ru/company/redmadrobot/blog/263111/)
-   * [Retain fragments](http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html)
-  * [Аутентификация через OAuth2](http://developer.alexanderklimov.ru/android/theory/oauth.php)
-  * **Авторизация Android-приложений с помощью социальных сетей**
-   * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
-   * [Проверка подлинности источника запроса на стороне сервера](http://www.mobilab.ru/androiddev/verifyingbackendcall.html)
-   * [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
-   * [Tips for integrating with Google Accounts on Android](http://android-developers.blogspot.ru/2014/10/tips-for-integrating-with-google.html)
+* [Сервис для преобразования json в pojo](http://www.jsonschema2pojo.org/)
+* [Сервис для преобразования pojo в parcel](http://www.parcelabler.com/)
+* [Parcelable. Передаём объекты](http://developer.alexanderklimov.ru/android/theory/parcelable.php)
+* [RESTful API для сервера – делаем правильно](https://habrahabr.ru/post/144011/)
+* [Почти всё про работу с Retrofit](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
+* **Управление сетевыми запросами при повороте экрана**
+ * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
+ * [Chronos](https://habrahabr.ru/company/redmadrobot/blog/263111/)
+ * [Retain fragments](http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html)
+   * [Handling Configuration Changes with Fragments](http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html)
+ * [The Real Best Practices to Save/Restore Activity's and Fragment's state. (StatedFragment is now deprecated)](https://inthecheesefactory.com/blog/fragment-state-saving-best-practices/en)
+ * [HANDLING ORIENTATION CHANGES ON ANDROID](http://code.hootsuite.com/orientation-changes-on-android/)
+* [Аутентификация через OAuth2](http://developer.alexanderklimov.ru/android/theory/oauth.php)
+* **Авторизация Android-приложений с помощью социальных сетей**
+ * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
+ * [Проверка подлинности источника запроса на стороне сервера](http://www.mobilab.ru/androiddev/verifyingbackendcall.html)
+ * [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
+ * [Tips for integrating with Google Accounts on Android](http://android-developers.blogspot.ru/2014/10/tips-for-integrating-with-google.html)
 
 ## Книги
  * [Б.Харди, Б.Филлипс - Android. Программирование для профессионалов](https://www.dropbox.com/s/xixrmxe7i1vfakr/%D0%91.%D0%A5%D0%B0%D1%80%D0%B4%D0%B8%2C%20%D0%91.%D0%A4%D0%B8%D0%BB%D0%BB%D0%B8%D0%BF%D1%81%20-%20Android.%20%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2.%202-%D0%B5%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20-%202016.pdf?dl=0)
