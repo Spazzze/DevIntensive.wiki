@@ -33,13 +33,14 @@
 
 ### Разное по верстке
 * [Android SuppressWarnings list](https://gist.github.com/elevenetc/bf795f94aaf3e92169ef)
-* [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
+* [Поиск в Андроид](https://developer.android.com/training/search/setup.html)
+ * [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
+ * [ANDROID RECYCLERVIEW FILTER SEARCH FUNCTIONALITY WITH SEARCH SUGGEST](http://inducesmile.com/android/android-recyclerview-filter-search-functionality-with-search-suggest/)
 * [RecyclerView](https://developer.android.com/training/material/lists-cards.html)
  * [Layout animations on RecyclerView](http://antonioleiva.com/layout-animations-on-recyclerview/)
  * [RecyclerView и CardView ](https://habrahabr.ru/post/237101/)
  * [Пример использования CardView и RecyclerView в Android](http://www.fandroid.info/primer-ispolzovaniya-cardview-i-recyclerview-v-android/)
- * [ANDROID RECYCLERVIEW FILTER SEARCH FUNCTIONALITY WITH SEARCH SUGGEST](http://inducesmile.com/android/android-recyclerview-filter-search-functionality-with-search-suggest/)
-* [Адаптеры и списки](http://metanit.com/java/android/5.1.php)
+ * [Адаптеры и списки](http://metanit.com/java/android/5.1.php)
 * [ListView](https://developer.android.com/guide/topics/ui/layout/listview.html)
  * [Знакомьтесь - ListView](http://developer.alexanderklimov.ru/android/views/listview.php)
  * [Using lists in Android (ListView) - Tutorial](http://www.vogella.com/tutorials/AndroidListView/article.html)
