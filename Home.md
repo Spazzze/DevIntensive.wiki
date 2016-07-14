@@ -32,6 +32,7 @@
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
 
 ### Разное по верстке
+* [Android SuppressWarnings list](https://gist.github.com/elevenetc/bf795f94aaf3e92169ef)
 * [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
 * [RecyclerView](https://developer.android.com/training/material/lists-cards.html)
  * [Layout animations on RecyclerView](http://antonioleiva.com/layout-animations-on-recyclerview/)
