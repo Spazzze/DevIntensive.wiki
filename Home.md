@@ -70,7 +70,6 @@
  * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
  * [Chronos](https://habrahabr.ru/company/redmadrobot/blog/263111/)
  * [Retain fragments](http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html)
-   * [Handling Configuration Changes with Fragments](http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html)
  * [The Real Best Practices to Save/Restore Activity's and Fragment's state. (StatedFragment is now deprecated)](https://inthecheesefactory.com/blog/fragment-state-saving-best-practices/en)
  * [HANDLING ORIENTATION CHANGES ON ANDROID](http://code.hootsuite.com/orientation-changes-on-android/)
 * [Аутентификация через OAuth2](http://developer.alexanderklimov.ru/android/theory/oauth.php)
