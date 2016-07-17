@@ -35,7 +35,10 @@
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
 
 ### Разное по верстке
-* [Introduction to Glide, Image Loader Library for Android, recommended by Google](https://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)
+* **Picasso vs Glide**
+ * [Introduction to Glide, Image Loader Library for Android, recommended by Google](https://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)
+ * [Glide all info](https://futurestud.io/blog/glide-getting-started)
+ * [Picasso all info](https://futurestud.io/blog/picasso-getting-started-simple-loading)
 * [Android SuppressWarnings list](https://gist.github.com/elevenetc/bf795f94aaf3e92169ef)
 * [Поиск в Андроид](https://developer.android.com/training/search/setup.html)
  * [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
@@ -59,7 +62,6 @@
 * [Android Material Design Floating Labels for EditText](http://www.androidhive.info/2015/09/android-material-design-floating-labels-for-edittext/)
   * [Download code](https://www.dropbox.com/s/16q19hgdrsj474c/FloatingLabels.zip?dl=0)
 * [URI — сложно о простом](https://habrahabr.ru/post/232385/)
-* [Picasso - A powerful image downloading and caching library for Android](http://square.github.io/picasso/)
 * [Android runtime permissions. Почему, зачем и как](https://habrahabr.ru/post/278945/)
 * [How to implement the Material-design Elevation for Pre-lollipop](http://stackoverflow.com/questions/30778189/how-to-implement-the-material-design-elevation-for-pre-lollipop)
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
