@@ -16,8 +16,9 @@
 
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
-* [Setting up Proguard in an Android project](http://responsiveandroid.com/2014/12/10/android-proguard-tutorial.html)
-* [Steps to enable ProGuard in Android Studio](https://www.quora.com/What-are-the-steps-to-enable-ProGuard-in-Android-Studio)
+* [ProGuard](https://developer.android.com/studio/build/shrink-code.html)
+ * [Setting up Proguard in an Android project](http://responsiveandroid.com/2014/12/10/android-proguard-tutorial.html)
+ * [Steps to enable ProGuard in Android Studio](https://www.quora.com/What-are-the-steps-to-enable-ProGuard-in-Android-Studio)
 
 ## Material Design
 * [Material Design - туториал](https://habrahabr.ru/company/redmadrobot/blog/252773/)
