@@ -14,6 +14,7 @@
 * [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
 * [Построение Android приложений шаг за шагом](https://habrahabr.ru/company/rambler-co/blog/275943/)
 * [Setting up Proguard in an Android project](http://responsiveandroid.com/2014/12/10/android-proguard-tutorial.html)
+* [Steps to enable ProGuard in Android Studio](https://www.quora.com/What-are-the-steps-to-enable-ProGuard-in-Android-Studio)
 
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
