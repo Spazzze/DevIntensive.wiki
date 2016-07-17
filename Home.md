@@ -13,6 +13,7 @@
   * [Best Practices for Testing](https://developer.android.com/training/testing/index.html)
 * [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
 * [Построение Android приложений шаг за шагом](https://habrahabr.ru/company/rambler-co/blog/275943/)
+* [Setting up Proguard in an Android project](http://responsiveandroid.com/2014/12/10/android-proguard-tutorial.html)
 
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
