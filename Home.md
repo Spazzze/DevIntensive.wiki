@@ -35,6 +35,7 @@
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
 
 ### Разное по верстке
+* [Introduction to Glide, Image Loader Library for Android, recommended by Google](https://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)
 * [Android SuppressWarnings list](https://gist.github.com/elevenetc/bf795f94aaf3e92169ef)
 * [Поиск в Андроид](https://developer.android.com/training/search/setup.html)
  * [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
