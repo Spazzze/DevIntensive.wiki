@@ -37,6 +37,10 @@
 ## Основа
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
+* [EventBus](http://www.andreas-schrade.de/2015/11/28/android-how-to-use-the-greenrobot-eventbus/)
+* [Потоки (UI Threads) в Андроид](https://m.habrahabr.ru/post/142256/)
+ * [Процессы и потоки в Android: пишем AsyncTask правильно](https://m.habrahabr.ru/post/124484/)
+ * [Работа с потоками через AsyncTask](http://microsin.net/programming/android/asynctask.html)
 
 ### Разное по верстке
 * **Picasso vs Glide**
@@ -48,6 +52,9 @@
  * [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
  * [ANDROID RECYCLERVIEW FILTER SEARCH FUNCTIONALITY WITH SEARCH SUGGEST](http://inducesmile.com/android/android-recyclerview-filter-search-functionality-with-search-suggest/)
 * [RecyclerView](https://developer.android.com/training/material/lists-cards.html)
+ * [Layout animations on RecyclerView](http://antonioleiva.com/layout-animations-on-recyclerview/)
+ * [RecyclerView animations done right](http://frogermcs.github.io/instamaterial-recyclerview-animations-done-right/)
+ * [RecyclerView “swipe to delete”](http://nemanjakovacevic.net/blog/english/2016/01/12/recyclerview-swipe-to-delete-no-3rd-party-lib-necessary/)
  * [Layout animations on RecyclerView](http://antonioleiva.com/layout-animations-on-recyclerview/)
  * [RecyclerView и CardView ](https://habrahabr.ru/post/237101/)
  * [Пример использования CardView и RecyclerView в Android](http://www.fandroid.info/primer-ispolzovaniya-cardview-i-recyclerview-v-android/)
@@ -71,6 +78,7 @@
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ## Network
+* [Stetho. A debug bridge for Android applications](http://facebook.github.io/stetho/)
 * [Сервис для преобразования json в pojo](http://www.jsonschema2pojo.org/)
 * [Сервис для преобразования pojo в parcel](http://www.parcelabler.com/)
 * [Parcelable. Передаём объекты](http://developer.alexanderklimov.ru/android/theory/parcelable.php)
@@ -78,6 +86,7 @@
 * [Почти всё про работу с Retrofit](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
 * **Управление сетевыми запросами при повороте экрана**
  * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
+   * [Обзор библиотеки Otto](http://java-help.ru/otto-review/)
  * [Chronos](https://habrahabr.ru/company/redmadrobot/blog/263111/)
  * [Retain fragments](http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html)
  * [The Real Best Practices to Save/Restore Activity's and Fragment's state. (StatedFragment is now deprecated)](https://inthecheesefactory.com/blog/fragment-state-saving-best-practices/en)
