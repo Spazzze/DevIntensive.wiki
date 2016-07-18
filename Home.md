@@ -77,6 +77,9 @@
 * [How to implement the Material-design Elevation for Pre-lollipop](http://stackoverflow.com/questions/30778189/how-to-implement-the-material-design-elevation-for-pre-lollipop)
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
+## Работа с данными (БД и др)
+* [Keeping Your Secrets Safe With greenDAO's Database Encryption](http://blog.egorand.me/keeping-your-secrets-safe-with-greendaos-database-encryption/)
+
 ## Network
 * [Stetho. A debug bridge for Android applications](http://facebook.github.io/stetho/)
 * [Сервис для преобразования json в pojo](http://www.jsonschema2pojo.org/)
