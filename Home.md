@@ -13,7 +13,7 @@
   * [Best Practices for Testing](https://developer.android.com/training/testing/index.html)
 * [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
 * [Построение Android приложений шаг за шагом](https://habrahabr.ru/company/rambler-co/blog/275943/)
-* [Грокаем RxJava](https://habrahabr.ru/post/265269/)
+* [RxJava](https://habrahabr.ru/post/265269/)
 
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
