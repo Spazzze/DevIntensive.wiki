@@ -14,6 +14,9 @@
 * [Лямбда-выражения в Java 8](https://m.habrahabr.ru/post/224593/)
 * [Построение Android приложений шаг за шагом](https://habrahabr.ru/company/rambler-co/blog/275943/)
 * [RxJava](https://habrahabr.ru/post/265269/)
+* [Шаблоны проектирования при разработке под Android. Часть 1](https://habrahabr.ru/post/131369/)
+ * [Часть 2 — MVP и Unit tests. Путь Джедая](https://habrahabr.ru/post/131446/)
+ * [Часть 3 — Пользовательский интерфейс, тестирование, AndroidMock](https://habrahabr.ru/post/131652/)
 
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
