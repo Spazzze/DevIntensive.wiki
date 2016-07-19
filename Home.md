@@ -31,6 +31,7 @@
 * [Material Design Icons 1](https://design.google.com/icons/)
 * [Material Design Icons 2](https://materialdesignicons.com)
 * [Material Design Icons 3](https://www.materialui.co/icons)
+* [Android Standard Res](https://android.googlesource.com/platform/frameworks/base/+/master/core/res/res/)
 * [All Android Device Metrics](https://design.google.com/devices/) 
 * [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/)
 
