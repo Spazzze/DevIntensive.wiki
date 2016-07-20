@@ -98,7 +98,7 @@
 * [RESTful API для сервера – делаем правильно](https://habrahabr.ru/post/144011/)
 * [Почти всё про работу с Retrofit](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
 * **Управление сетевыми запросами при повороте экрана**
- * см. раздел [Потоки](#Threads).
+ * см. раздел [Потоки](#threads).
 * [Аутентификация через OAuth2](http://developer.alexanderklimov.ru/android/theory/oauth.php)
 * **Авторизация Android-приложений с помощью социальных сетей**
  * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
