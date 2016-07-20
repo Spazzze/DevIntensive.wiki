@@ -42,6 +42,7 @@
  * [Для чего нужен EventBus и его аналог Otto](http://ru.stackoverflow.com/questions/470899/%D0%94%D0%BB%D1%8F-%D1%87%D0%B5%D0%B3%D0%BE-%D0%BD%D1%83%D0%B6%D0%BD%D0%B0-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-eventbus-%D0%B8%D0%BB%D0%B8-%D0%B5%D1%91-%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3-otto)
  * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
  * [Обзор библиотеки Otto](http://java-help.ru/otto-review/)
+
 ### Потоки
 * [Потоки (UI Threads) в Андроид](https://m.habrahabr.ru/post/142256/)
 * [Процессы и потоки в Android: пишем AsyncTask правильно](https://m.habrahabr.ru/post/124484/)
