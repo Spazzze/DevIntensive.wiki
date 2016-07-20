@@ -1,6 +1,6 @@
 #Полезные ссылки для разработки под Android
 
-## Качество и построение кода:
+##Качество и построение кода:
 * [Best practices для Android. Разметка кода и другое](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
 * [Best practices для Android официальная документация](https://developer.android.com/training/best-ui.html). Включает в себя:
@@ -24,7 +24,7 @@
  * [Setting up Proguard in an Android project](http://responsiveandroid.com/2014/12/10/android-proguard-tutorial.html)
  * [Steps to enable ProGuard in Android Studio](https://www.quora.com/What-are-the-steps-to-enable-ProGuard-in-Android-Studio)
 
-## Material Design
+##Material Design
 * [Material Design - туториал](https://habrahabr.ru/company/redmadrobot/blog/252773/)
 * [Material Design - официальное руководство от Google](https://material.google.com/layout/metrics-keylines.html)
 * [Перевод на русский: Material Design - официальное руководство от Google](http://css-live.ru/articles/materialnyj-dizajn-maket-metriki-i-kontury.html)
@@ -35,7 +35,7 @@
 * [All Android Device Metrics](https://design.google.com/devices/) 
 * [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/)
 
-## Основа
+##Основа
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
 * [EventBus](http://www.andreas-schrade.de/2015/11/28/android-how-to-use-the-greenrobot-eventbus/)
@@ -43,7 +43,7 @@
  * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
  * [Обзор библиотеки Otto](http://java-help.ru/otto-review/)
 
-### Потоки
+###Потоки
 * [Потоки (UI Threads) в Андроид](https://m.habrahabr.ru/post/142256/)
 * [Процессы и потоки в Android: пишем AsyncTask правильно](https://m.habrahabr.ru/post/124484/)
 * [Работа с потоками через AsyncTask](http://microsin.net/programming/android/asynctask.html)
@@ -52,7 +52,7 @@
 * [The Real Best Practices to Save/Restore Activity's and Fragment's state. (StatedFragment is now deprecated)](https://inthecheesefactory.com/blog/fragment-state-saving-best-practices/en)
 * [HANDLING ORIENTATION CHANGES ON ANDROID](http://code.hootsuite.com/orientation-changes-on-android/)
 
-### Разное по верстке
+###Разное по верстке
 * **Picasso vs Glide**
  * [Introduction to Glide, Image Loader Library for Android, recommended by Google](https://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)
  * [Glide all info](https://futurestud.io/blog/glide-getting-started)
@@ -87,10 +87,10 @@
 * [How to implement the Material-design Elevation for Pre-lollipop](http://stackoverflow.com/questions/30778189/how-to-implement-the-material-design-elevation-for-pre-lollipop)
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
-## Работа с данными (БД и др)
+##Работа с данными (БД и др)
 * [Keeping Your Secrets Safe With greenDAO's Database Encryption](http://blog.egorand.me/keeping-your-secrets-safe-with-greendaos-database-encryption/)
 
-## Network
+##Network
 * [Stetho. A debug bridge for Android applications](http://facebook.github.io/stetho/)
 * [Сервис для преобразования json в pojo](http://www.jsonschema2pojo.org/)
 * [Сервис для преобразования pojo в parcel](http://www.parcelabler.com/)
@@ -98,7 +98,7 @@
 * [RESTful API для сервера – делаем правильно](https://habrahabr.ru/post/144011/)
 * [Почти всё про работу с Retrofit](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
 * **Управление сетевыми запросами при повороте экрана**
- * см. раздел [Потоки](### Потоки).
+ * см. раздел [Потоки](###Потоки).
 * [Аутентификация через OAuth2](http://developer.alexanderklimov.ru/android/theory/oauth.php)
 * **Авторизация Android-приложений с помощью социальных сетей**
  * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
@@ -106,29 +106,29 @@
  * [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
  * [Tips for integrating with Google Accounts on Android](http://android-developers.blogspot.ru/2014/10/tips-for-integrating-with-google.html)
 
-## Книги
+##Книги
  * [Б.Харди, Б.Филлипс - Android. Программирование для профессионалов](https://www.dropbox.com/s/xixrmxe7i1vfakr/%D0%91.%D0%A5%D0%B0%D1%80%D0%B4%D0%B8%2C%20%D0%91.%D0%A4%D0%B8%D0%BB%D0%BB%D0%B8%D0%BF%D1%81%20-%20Android.%20%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2.%202-%D0%B5%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20-%202016.pdf?dl=0)
 
-## Emulators related
+##Emulators related
 
  * [Genymotion with Google Play Services](https://www.dropbox.com/sh/hqcz0u06izwzomq/AAC6OxWn44ZrMDOBnpbZZqqSa?dl=0)
 
-## Полезные ссылки общего назначения:
+##Полезные ссылки общего назначения:
 * [Удобная вещь, чтобы научиться работать с Git, learngitbranching.js.org](http://learngitbranching.js.org/)
 * [Онлайн компилятор Java](https://repl.it/languages/java)
 * [Онлайн компилятор Java 2](http://www.tutorialspoint.com/compile_java8_online.php)
 * [Подбор маски ввода по номеру телефона](http://andr-04.github.io/inputmask-multi/ru.html)
 * [Хороший сайт по Regex](https://regex101.com/)
 
-## Полезные ссылки по Java:
+##Полезные ссылки по Java:
 - [Список полезных ссылок для Java программиста](https://github.com/Vedenin/useful-java-links/tree/master/link-rus)
 - [1000+ часов видео по Java на русском (Курсы Ивана Головач)](https://habrahabr.ru/company/golovachcourses/blog/215275/)
 
-## Troubleshooting
+##Troubleshooting
 
 * [Keyboard layout stop switching sometimes](https://youtrack.jetbrains.com/issue/IDEABKL-6290#u=1414423486771)
 
-## Etc
+##Etc
 
 * [Музыка для программирования](http://musicforprogramming.net/)
 
