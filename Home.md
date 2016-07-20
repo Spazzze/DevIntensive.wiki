@@ -43,8 +43,8 @@
  * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
  * [Обзор библиотеки Otto](http://java-help.ru/otto-review/)
 
-###Потоки
-* [Потоки (UI Threads) в Андроид](https://m.habrahabr.ru/post/142256/)
+###Threads
+* [UI Поток в Андроид](https://m.habrahabr.ru/post/142256/)
 * [Процессы и потоки в Android: пишем AsyncTask правильно](https://m.habrahabr.ru/post/124484/)
 * [Работа с потоками через AsyncTask](http://microsin.net/programming/android/asynctask.html)
 * [Chronos](https://habrahabr.ru/company/redmadrobot/blog/263111/)
@@ -98,7 +98,7 @@
 * [RESTful API для сервера – делаем правильно](https://habrahabr.ru/post/144011/)
 * [Почти всё про работу с Retrofit](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
 * **Управление сетевыми запросами при повороте экрана**
- * см. раздел [Потоки](###Потоки).
+ * см. раздел [Потоки](###Threads).
 * [Аутентификация через OAuth2](http://developer.alexanderklimov.ru/android/theory/oauth.php)
 * **Авторизация Android-приложений с помощью социальных сетей**
  * [Авторизация через Google в Android и проверка токена на сервере](https://habrahabr.ru/post/229039/)
