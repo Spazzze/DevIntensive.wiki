@@ -62,6 +62,7 @@
  * [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
  * [ANDROID RECYCLERVIEW FILTER SEARCH FUNCTIONALITY WITH SEARCH SUGGEST](http://inducesmile.com/android/android-recyclerview-filter-search-functionality-with-search-suggest/)
 * [RecyclerView](https://developer.android.com/training/material/lists-cards.html)
+ * [Drag and Swipe with RecyclerView](https://medium.com/@ipaulpro/drag-and-swipe-with-recyclerview-b9456d2b1aaf#.edzwuu9zm)
  * [Layout animations on RecyclerView](http://antonioleiva.com/layout-animations-on-recyclerview/)
  * [RecyclerView animations done right](http://frogermcs.github.io/instamaterial-recyclerview-animations-done-right/)
  * [RecyclerView “swipe to delete”](http://nemanjakovacevic.net/blog/english/2016/01/12/recyclerview-swipe-to-delete-no-3rd-party-lib-necessary/)
