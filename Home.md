@@ -23,6 +23,7 @@
 * [ProGuard](https://developer.android.com/studio/build/shrink-code.html)
  * [Setting up Proguard in an Android project](http://responsiveandroid.com/2014/12/10/android-proguard-tutorial.html)
  * [Steps to enable ProGuard in Android Studio](https://www.quora.com/What-are-the-steps-to-enable-ProGuard-in-Android-Studio)
+* [Android SuppressWarnings list](https://gist.github.com/elevenetc/bf795f94aaf3e92169ef)
 
 ##Material Design
 * [Material Design - туториал](https://habrahabr.ru/company/redmadrobot/blog/252773/)
@@ -61,7 +62,6 @@
  * [Introduction to Glide, Image Loader Library for Android, recommended by Google](https://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)
  * [Glide all info](https://futurestud.io/blog/glide-getting-started)
  * [Picasso all info](https://futurestud.io/blog/picasso-getting-started-simple-loading)
-* [Android SuppressWarnings list](https://gist.github.com/elevenetc/bf795f94aaf3e92169ef)
 * [Поиск в Андроид](https://developer.android.com/training/search/setup.html)
  * [Creating a Search Field in Your Android app](https://androidhub.intel.com/en/posts/nglauber/Android_Search.html)
  * [ANDROID RECYCLERVIEW FILTER SEARCH FUNCTIONALITY WITH SEARCH SUGGEST](http://inducesmile.com/android/android-recyclerview-filter-search-functionality-with-search-suggest/)
