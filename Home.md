@@ -38,10 +38,6 @@
 ##Основа
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
-* [EventBus](http://www.andreas-schrade.de/2015/11/28/android-how-to-use-the-greenrobot-eventbus/)
- * [Для чего нужен EventBus и его аналог Otto](http://ru.stackoverflow.com/questions/470899/%D0%94%D0%BB%D1%8F-%D1%87%D0%B5%D0%B3%D0%BE-%D0%BD%D1%83%D0%B6%D0%BD%D0%B0-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-eventbus-%D0%B8%D0%BB%D0%B8-%D0%B5%D1%91-%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3-otto)
- * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
- * [Обзор библиотеки Otto](http://java-help.ru/otto-review/)
 
 ##Безопасность
 * [Using Cryptography to Store Credentials Safely](http://android-developers.blogspot.ru/2013/02/using-cryptography-to-store-credentials.html)
@@ -54,6 +50,11 @@
 * [Retain fragments](http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html)
 * [The Real Best Practices to Save/Restore Activity's and Fragment's state. (StatedFragment is now deprecated)](https://inthecheesefactory.com/blog/fragment-state-saving-best-practices/en)
 * [HANDLING ORIENTATION CHANGES ON ANDROID](http://code.hootsuite.com/orientation-changes-on-android/)
+* [EventBus](http://www.andreas-schrade.de/2015/11/28/android-how-to-use-the-greenrobot-eventbus/)
+ * [Для чего нужен EventBus и его аналог Otto](http://ru.stackoverflow.com/questions/470899/%D0%94%D0%BB%D1%8F-%D1%87%D0%B5%D0%B3%D0%BE-%D0%BD%D1%83%D0%B6%D0%BD%D0%B0-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-eventbus-%D0%B8%D0%BB%D0%B8-%D0%B5%D1%91-%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3-otto)
+ * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
+ * [Обзор библиотеки Otto](http://java-help.ru/otto-review/)
+
 
 ###Разное по верстке
 * **Picasso vs Glide**
