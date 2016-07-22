@@ -43,6 +43,9 @@
  * [Otto](http://mdswanson.com/blog/2014/04/07/durable-android-rest-clients.html)
  * [Обзор библиотеки Otto](http://java-help.ru/otto-review/)
 
+##Безопасность
+* [Using Cryptography to Store Credentials Safely](http://android-developers.blogspot.ru/2013/02/using-cryptography-to-store-credentials.html)
+
 ###Threads
 * [UI Поток в Андроид](https://m.habrahabr.ru/post/142256/)
 * [Процессы и потоки в Android: пишем AsyncTask правильно](https://m.habrahabr.ru/post/124484/)
