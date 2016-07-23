@@ -120,6 +120,7 @@
 
 ##Полезные ссылки общего назначения:
 * [Удобная вещь, чтобы научиться работать с Git, learngitbranching.js.org](http://learngitbranching.js.org/)
+* [Эффективное использование Github](https://m.habrahabr.ru/company/2gis/blog/306166/)
 * [Онлайн компилятор Java](https://repl.it/languages/java)
 * [Онлайн компилятор Java 2](http://www.tutorialspoint.com/compile_java8_online.php)
 * [Подбор маски ввода по номеру телефона](http://andr-04.github.io/inputmask-multi/ru.html)
