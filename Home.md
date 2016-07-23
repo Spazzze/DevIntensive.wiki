@@ -39,6 +39,8 @@
 ##Основа
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
+* [Фрагменты](https://developer.android.com/guide/components/fragments.html?hl=ru#EventCallbacks)
+ * [Multi-pane development in Android with Fragments](http://www.vogella.com/tutorials/AndroidFragments/article.html#persisting-data-in-fragments)
 
 ##Безопасность
 * [Using Cryptography to Store Credentials Safely](http://android-developers.blogspot.ru/2013/02/using-cryptography-to-store-credentials.html)
