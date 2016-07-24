@@ -40,6 +40,7 @@
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
 * [Фрагменты](https://developer.android.com/guide/components/fragments.html?hl=ru#EventCallbacks)
+ * [Фрагменты в Android](http://developer.alexanderklimov.ru/android/theory/fragments.php)
  * [Multi-pane development in Android with Fragments](http://www.vogella.com/tutorials/AndroidFragments/article.html#persisting-data-in-fragments)
 * [Data Binding](https://developer.android.com/topic/libraries/data-binding/index.html)
  * [DataBinding: ускоряем разработку приложений под Android](https://stfalcon.com/ru/blog/post/faster-android-apps-with-databinding)
