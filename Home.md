@@ -101,6 +101,7 @@
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
 ##Работа с данными (БД и др)
+* [greenDao JavaDoc](http://greenrobot.org/files/greendao/javadoc/2.1/de/greenrobot/dao/AbstractDao.html)
 * [Keeping Your Secrets Safe With greenDAO's Database Encryption](http://blog.egorand.me/keeping-your-secrets-safe-with-greendaos-database-encryption/)
 
 ##Network
