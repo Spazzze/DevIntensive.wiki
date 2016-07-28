@@ -67,6 +67,7 @@
 
 ###Разное по верстке
 * **Picasso vs Glide**
+ * [Glide transformations library](https://github.com/wasabeef/glide-transformations)
  * [Introduction to Glide, Image Loader Library for Android, recommended by Google](https://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)
  * [Glide all info](https://futurestud.io/blog/glide-getting-started)
  * [Picasso all info](https://futurestud.io/blog/picasso-getting-started-simple-loading)
