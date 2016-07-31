@@ -67,6 +67,7 @@
 
 
 ###Разное по верстке
+* [SVG -> XML Android](http://inloop.github.io/svg2android/)
 * **Picasso vs Glide**
  * [Glide transformations library](https://github.com/wasabeef/glide-transformations)
  * [Introduction to Glide, Image Loader Library for Android, recommended by Google](https://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)
