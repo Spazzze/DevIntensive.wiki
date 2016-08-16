@@ -67,6 +67,7 @@
 
 
 ###Разное по верстке
+* [Дружественное введение в Dagger 2. Часть 1](https://habrahabr.ru/post/307434/)
 * [SVG -> XML Android](http://inloop.github.io/svg2android/)
 * **Picasso vs Glide**
  * [Glide transformations library](https://github.com/wasabeef/glide-transformations)
