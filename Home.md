@@ -17,6 +17,7 @@
 * [Шаблоны проектирования при разработке под Android. Часть 1](https://habrahabr.ru/post/131369/)
  * [Часть 2 — MVP и Unit tests. Путь Джедая](https://habrahabr.ru/post/131446/)
  * [Часть 3 — Пользовательский интерфейс, тестирование, AndroidMock](https://habrahabr.ru/post/131652/)
+* [Дружественное введение в Dagger 2. Часть 1](https://habrahabr.ru/post/307434/)
 
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
@@ -67,7 +68,6 @@
 
 
 ###Разное по верстке
-* [Дружественное введение в Dagger 2. Часть 1](https://habrahabr.ru/post/307434/)
 * [SVG -> XML Android](http://inloop.github.io/svg2android/)
 * **Picasso vs Glide**
  * [Glide transformations library](https://github.com/wasabeef/glide-transformations)
