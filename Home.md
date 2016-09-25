@@ -21,6 +21,7 @@
  * [Несколько примеров практического использования RxJava](https://habrahabr.ru/post/309154/)
  * [RxAndroid and Retrofit 2.0](https://medium.freecodecamp.com/rxandroid-and-retrofit-2-0-66dc52725fff#.pzp3nifkz)
  * [Retrofit 2 and Rx Java call adapter error handling](http://bytes.babbel.com/en/articles/2016-03-16-retrofit2-rxjava-error-handling.html)
+ * [Rx Documentation](http://reactivex.io/documentation/observable.html)
 * [Шаблоны проектирования при разработке под Android. Часть 1](https://habrahabr.ru/post/131369/)
  * [Часть 2 — MVP и Unit tests. Путь Джедая](https://habrahabr.ru/post/131446/)
  * [Часть 3 — Пользовательский интерфейс, тестирование, AndroidMock](https://habrahabr.ru/post/131652/)
