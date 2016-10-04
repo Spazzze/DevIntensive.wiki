@@ -33,6 +33,7 @@
  * [Docs](https://kotlinlang.org/docs/reference/)
 
 ##Настройка Android Studio
+* [Color themes](http://color-themes.com/?view=index)
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
 * [ProGuard](https://developer.android.com/studio/build/shrink-code.html)
  * [Setting up Proguard in an Android project](http://responsiveandroid.com/2014/12/10/android-proguard-tutorial.html)
