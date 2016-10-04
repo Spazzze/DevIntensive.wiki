@@ -27,6 +27,11 @@
  * [Часть 3 — Пользовательский интерфейс, тестирование, AndroidMock](https://habrahabr.ru/post/131652/)
 * [Дружественное введение в Dagger 2. Часть 1](https://habrahabr.ru/post/307434/)
 
+##Kotlin
+ * [Шпаргалка по Kotlin](http://java-help.ru/kotlin-cheat-sheet/)
+ * [Samples - Try Kotlin](http://try.kotlinlang.org/)
+ * [Docs](https://kotlinlang.org/docs/reference/)
+
 ##Настройка Android Studio
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
 * [ProGuard](https://developer.android.com/studio/build/shrink-code.html)
