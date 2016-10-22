@@ -50,6 +50,7 @@
 * [Android Standard Res](https://android.googlesource.com/platform/frameworks/base/+/master/core/res/res/)
 * [All Android Device Metrics](https://design.google.com/devices/) 
 * [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/)
+* [Tool for resize pic at all dpi](https://github.com/redwarp/9-Patch-Resizer/releases)
 
 ##Основа
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
