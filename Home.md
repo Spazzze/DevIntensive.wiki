@@ -53,6 +53,7 @@
 * [Tool for resize pic at all dpi](https://github.com/redwarp/9-Patch-Resizer/releases)
 
 ##Основа
+* [Мягкие ссылки на страже доступной памяти или как экономить память правильно](https://habrahabr.ru/post/169883/)
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
 * [Фрагменты](https://developer.android.com/guide/components/fragments.html?hl=ru#EventCallbacks)
