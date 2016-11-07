@@ -166,7 +166,8 @@
 * [Keyboard layout stop switching sometimes](https://youtrack.jetbrains.com/issue/IDEABKL-6290#u=1414423486771)
 
 ##Etc
-
+* [Темы для Android Studio и не только](http://color-themes.com)
+* [Темы для Xcode и не только](http://www.codethemes.net/)
 * [Музыка для программирования](http://musicforprogramming.net/)
 
 ## Fun
