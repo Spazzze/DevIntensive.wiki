@@ -162,7 +162,7 @@
 - [1000+ часов видео по Java на русском (Курсы Ивана Головач)](https://habrahabr.ru/company/golovachcourses/blog/215275/)
 
 ##Troubleshooting
-
+* [Recyclerview in Nestedscrollview problem](http://stackoverflow.com/questions/36314836/recycler-view-inside-nestedscrollview-causes-scroll-to-start-in-the-middle)
 * [Keyboard layout stop switching sometimes](https://youtrack.jetbrains.com/issue/IDEABKL-6290#u=1414423486771)
 
 ##Etc
