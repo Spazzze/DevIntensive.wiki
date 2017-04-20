@@ -1,6 +1,6 @@
-#Полезные ссылки для разработки под Android
+# Полезные ссылки для разработки под Android
 
-##Качество и построение кода:
+## Качество и построение кода:
 * [Best practices для Android. Разметка кода и другое](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
 * [Best practices для Android официальная документация](https://developer.android.com/training/best-ui.html). Включает в себя:
@@ -27,12 +27,12 @@
  * [Часть 3 — Пользовательский интерфейс, тестирование, AndroidMock](https://habrahabr.ru/post/131652/)
 * [Дружественное введение в Dagger 2. Часть 1](https://habrahabr.ru/post/307434/)
 
-##Kotlin
+## Kotlin
  * [Шпаргалка по Kotlin](http://java-help.ru/kotlin-cheat-sheet/)
  * [Samples - Try Kotlin](http://try.kotlinlang.org/)
  * [Docs](https://kotlinlang.org/docs/reference/)
 
-##Настройка Android Studio
+## Настройка Android Studio
 * [Color themes](http://color-themes.com/?view=index)
 * [Советы по настройке Android Studio](http://developer.alexanderklimov.ru/android/tips-studio.php)
 * [ProGuard](https://developer.android.com/studio/build/shrink-code.html)
@@ -40,7 +40,7 @@
  * [Steps to enable ProGuard in Android Studio](https://www.quora.com/What-are-the-steps-to-enable-ProGuard-in-Android-Studio)
 * [Android SuppressWarnings list](https://gist.github.com/elevenetc/bf795f94aaf3e92169ef)
 
-##Material Design
+## Material Design
 * [Material Design - туториал](https://habrahabr.ru/company/redmadrobot/blog/252773/)
 * [Material Design - официальное руководство от Google](https://material.google.com/layout/metrics-keylines.html)
 * [Перевод на русский: Material Design - официальное руководство от Google](http://css-live.ru/articles/materialnyj-dizajn-maket-metriki-i-kontury.html)
@@ -52,7 +52,7 @@
 * [Everything about sizes and dimensions in Android](http://android4beginners.com/2013/07/appendix-c-everything-about-sizes-and-dimensions-in-android/)
 * [Tool for resize pic at all dpi](https://github.com/redwarp/9-Patch-Resizer/releases)
 
-##Основа
+## Основа
 * [Мягкие ссылки на страже доступной памяти или как экономить память правильно](https://habrahabr.ru/post/169883/)
 * [Context, Activity, Service](http://programador.ru/android-class-diagram/)
 * [Context Object Pattern](https://www.dropbox.com/s/8o9999x32jmxraf/Context-Object-Pattern.pdf?dl=0) 
@@ -66,10 +66,10 @@
  * [Data Binding in RecyclerView](https://habrahabr.ru/company/dataart/blog/267735/)
 
 
-##Безопасность
+## Безопасность
 * [Using Cryptography to Store Credentials Safely](http://android-developers.blogspot.ru/2013/02/using-cryptography-to-store-credentials.html)
 
-###Threads
+### Threads
 * [UI Поток в Андроид](https://m.habrahabr.ru/post/142256/)
 * [Процессы и потоки в Android: пишем AsyncTask правильно](https://m.habrahabr.ru/post/124484/)
 * [Работа с потоками через AsyncTask](http://microsin.net/programming/android/asynctask.html)
@@ -83,7 +83,7 @@
  * [Обзор библиотеки Otto](http://java-help.ru/otto-review/)
 
 
-###Разное по верстке
+### Разное по верстке
 * [SVG -> XML Android](http://inloop.github.io/svg2android/)
 * **Picasso vs Glide**
  * [Glide transformations library](https://github.com/wasabeef/glide-transformations)
@@ -119,11 +119,11 @@
 * [How to implement the Material-design Elevation for Pre-lollipop](http://stackoverflow.com/questions/30778189/how-to-implement-the-material-design-elevation-for-pre-lollipop)
 * [Fullscreen background image to fit all devices](http://stackoverflow.com/questions/10574363/android-splash-screen-image-sizes-to-fit-all-devices/15744389)
 
-##Работа с данными (БД и др)
+## Работа с данными (БД и др)
 * [greenDao JavaDoc](http://greenrobot.org/files/greendao/javadoc/2.1/de/greenrobot/dao/AbstractDao.html)
 * [Keeping Your Secrets Safe With greenDAO's Database Encryption](http://blog.egorand.me/keeping-your-secrets-safe-with-greendaos-database-encryption/)
 
-##Network
+## Network
 * [Stetho. A debug bridge for Android applications](http://facebook.github.io/stetho/)
 * [Сервис для преобразования json в pojo](http://www.jsonschema2pojo.org/)
 * [Сервис для преобразования pojo в parcel](http://www.parcelabler.com/)
@@ -139,17 +139,17 @@
  * [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
  * [Tips for integrating with Google Accounts on Android](http://android-developers.blogspot.ru/2014/10/tips-for-integrating-with-google.html)
 
-##Книги
+## Книги
  * [Б.Харди, Б.Филлипс - Android. Программирование для профессионалов](https://www.dropbox.com/s/xixrmxe7i1vfakr/%D0%91.%D0%A5%D0%B0%D1%80%D0%B4%D0%B8%2C%20%D0%91.%D0%A4%D0%B8%D0%BB%D0%BB%D0%B8%D0%BF%D1%81%20-%20Android.%20%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2.%202-%D0%B5%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20-%202016.pdf?dl=0)
 
-##Полезные библиотеки
+## Полезные библиотеки
  * [Сборник открытых библиотек визуализации UI](https://github.com/wasabeef/awesome-android-ui)
 
-##Emulators related
+## Emulators related
 
  * [Genymotion with Google Play Services](https://www.dropbox.com/sh/hqcz0u06izwzomq/AAC6OxWn44ZrMDOBnpbZZqqSa?dl=0)
 
-##Полезные ссылки общего назначения:
+## Полезные ссылки общего назначения:
 * [Удобная вещь, чтобы научиться работать с Git, learngitbranching.js.org](http://learngitbranching.js.org/)
 * [Эффективное использование Github](https://m.habrahabr.ru/company/2gis/blog/306166/)
 * [Онлайн компилятор Java](https://repl.it/languages/java)
@@ -157,15 +157,15 @@
 * [Подбор маски ввода по номеру телефона](http://andr-04.github.io/inputmask-multi/ru.html)
 * [Хороший сайт по Regex](https://regex101.com/)
 
-##Полезные ссылки по Java:
+## Полезные ссылки по Java:
 - [Список полезных ссылок для Java программиста](https://github.com/Vedenin/useful-java-links/tree/master/link-rus)
 - [1000+ часов видео по Java на русском (Курсы Ивана Головач)](https://habrahabr.ru/company/golovachcourses/blog/215275/)
 
-##Troubleshooting
+## Troubleshooting
 * [Recyclerview in Nestedscrollview problem](http://stackoverflow.com/questions/36314836/recycler-view-inside-nestedscrollview-causes-scroll-to-start-in-the-middle)
 * [Keyboard layout stop switching sometimes](https://youtrack.jetbrains.com/issue/IDEABKL-6290#u=1414423486771)
 
-##Etc
+## Etc
 * [Темы для Android Studio и не только](http://color-themes.com)
 * [Темы для Xcode и не только](http://www.codethemes.net/)
 * [Музыка для программирования](http://musicforprogramming.net/)
