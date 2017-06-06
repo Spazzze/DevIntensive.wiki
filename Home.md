@@ -1,6 +1,7 @@
 # Полезные ссылки для разработки под Android
 
 ## Качество и построение кода:
+* [Best Practices: Splash](https://plus.google.com/+AndroidDevelopers/posts/Z1Wwainpjhd)
 * [Best practices для Android. Разметка кода и другое](https://github.com/tremerhl/android-best-practices-russian/blob/master/README.md)
 * [Best practices для Android от Google](https://habrahabr.ru/post/264255/)
 * [Best practices для Android официальная документация](https://developer.android.com/training/best-ui.html). Включает в себя:
